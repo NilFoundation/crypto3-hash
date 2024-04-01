@@ -34,13 +34,18 @@
 
 #include <nil/crypto3/detail/static_digest.hpp>
 
+// TODO: rename this file
 namespace nil {
     namespace crypto3 {
         template<typename Hash, typename = typename std::enable_if<detail::is_hash<Hash>::value>::type>
         struct accumulator_set
-            : public boost::accumulators::accumulator_set<typename Hash::digest_type,
-                                                          boost::accumulators::features<accumulators::tag::hash<Hash>>,
-                                                          std::size_t> {
+            : public boost::accumulators::accumulator_set<
+                typename Hash::digest_type,
+                boost::accumulators::features<
+                    typename Hash::accumulator_tag
+                >,
+                std::size_t
+            > {
             typedef Hash hash_type;
         };
     }    // namespace crypto3
