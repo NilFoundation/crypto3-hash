@@ -3,7 +3,7 @@
 [![Build Status](https://travis-ci.com/NilFoundation/hash.svg?branch=master)](https://travis-ci.com/NilFoundation/hash)
 
 Hashes for =nil; Foundation's cryptography suite.
-
+dummy change
 ## Building
 
 This library uses Boost CMake build modules (https://github.com/BoostCMake/cmake_modules.git). To actually include this
